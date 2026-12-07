@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flanko - Head-Shadow Panner · Stefano Baldan</title>
+  <meta name="description" content="Flanko pans a sound the way a head does, by shadowing the top end at the far ear. One knob, an exact mono fold-down, no latency. Free VST3 / AU / CLAP plugin." />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:title" content="Flanko - Head-Shadow Panner" />
+  <meta property="og:description" content="Placement built from tone rather than level. A panner that folds back to mono exactly." />
+  <meta property="og:type" content="website" />
+</head>
+<body class="page-light">
+  <header class="site-head">
+    <div class="wrap">
+      <a class="wordmark" href="/#home">Stefano&nbsp;Baldan</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/#music">Music</a>
+        <a href="/#plugins" aria-current="page">Plugins</a>
+        <a href="/#research">Research</a>
+        <a href="/#about">About</a>
+        <a href="mailto:singintime@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Head-shadow panner · VST3 · AU · CLAP</p>
+        <h1>Flanko</h1>
+        <p class="lead" style="max-width: 56ch;">
+          A panner with one knob that places a sound the way a head does: the far
+          ear hears the top end shadowed, and both ears keep the low end. Fold it
+          back to mono and the original signal comes back, sample for sample.
+          <span class="accent">Placement from tone, not from level.</span>
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_LLV8KPuVwhy2emXaiXX8RzXoY4xh9ZlnAh3IE2IWSxt">Download free - pay what you want</a>
+          <a class="btn btn-ghost" href="#proof">See the proof</a>
+        </div>
+        <div class="plugin-shot">
+          <img src="/assets/img/flanko-ui.png" width="680" height="360"
+               alt="The Flanko plugin: a dark panel reading STEFANO BALDAN / FLANKO / HEAD-SHADOW PANNER on the left, with a single Pan knob set to -60% on the right." />
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- HOW IT WORKS -->
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>A head is a filter, so Flanko is one.</h2>
+        <p class="lead" style="max-width: 62ch;">
+          Above roughly 1.2 kHz a head casts an acoustic shadow on the ear facing
+          away from a sound, and the ear facing it gets a small lift. Below that,
+          the sound bends round the head and both ears hear it almost equally.
+          Flanko applies exactly that, from a standard spherical-head model: at
+          hard pan the near ear gets about +5.6 dB of top end and the far ear
+          about -20 dB, while the low end stays where it was.
+        </p>
+
+        <div class="features" style="margin-top: 2.2rem;">
+          <div class="feature">
+            <h3>Hard pans that stay out of one ear</h3>
+            <p>
+              A level panner turns the far channel down until it's gone, and on
+              headphones a hard-panned part ends up sitting inside one ear. With
+              Flanko both ears still hear it, the far one through the shadow, so
+              it sits off to the side of the head.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>No delays, so no comb filtering</h3>
+            <p>
+              A real head also delays the far ear by up to about two thirds of a
+              millisecond, and that delay is what turns a mono fold-down into
+              comb filtering. Flanko leaves it out on purpose. There's no delay
+              anywhere in the signal path, and no latency.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>The bass stays in the middle</h3>
+            <p>
+              Only the top end moves. However the parts of a mix are spread, the
+              low end stays centred, which is where it belongs on headphones and
+              on speakers alike.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- PROOF -->
+    <section id="proof">
+      <div class="wrap">
+        <p class="eyebrow">Don't take my word for it</p>
+        <h2>The null test.</h2>
+        <p class="lead" style="max-width: 62ch;">
+          The two shelves are designed so that whatever one ear loses, the other
+          gains, at every frequency and every pan position. Put Flanko on a mono
+          source, pan it anywhere, and sum its output to mono at half level per
+          side. Play that against the untouched dry track with one of the two
+          polarity-flipped, and they cancel completely: silence, to floating-point
+          precision. It holds while the knob is automated, too.
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- STEREO SOURCES -->
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">Stereo sources</p>
+        <h2>Narrower as it moves out.</h2>
+        <p class="lead" style="max-width: 64ch;">
+          A wide source moved to the side of the listener is seen at an angle and
+          covers less of the field. Flanko narrows a stereo source by the same law
+          as the pan itself, down to mono at hard pan, so there's still only one
+          knob. At centre the plugin is an exact bypass.
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- THE INTERFACE -->
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">The whole interface</p>
+        <h2>One <span class="accent">Pan</span> knob, -100 to +100%.</h2>
+        <p class="lead" style="max-width: 62ch;">
+          That's the whole plugin. It's keyboard-operable, and screen readers find
+          the knob and read its value: VoiceOver on macOS, NVDA, JAWS and Narrator
+          on Windows.
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- SPECS -->
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">Compatibility</p>
+        <h2>Drops into your session.</h2>
+        <ul class="specs" style="margin-top: 1.6rem;">
+          <li><b>Formats</b> VST3 · Audio Unit · CLAP</li>
+          <li><b>macOS</b> 10.15+ · Apple Silicon &amp; Intel · signed &amp; notarized</li>
+          <li><b>Windows</b> 64-bit</li>
+          <li><b>Routing</b> Mono or stereo in → stereo out</li>
+          <li><b>Latency</b> None</li>
+          <li><b>Price</b> Free · pay what you want</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_LLV8KPuVwhy2emXaiXX8RzXoY4xh9ZlnAh3IE2IWSxt">Get Flanko</a>
+          <a class="btn btn-ghost" href="/assets/docs/flanko-manual.pdf">Read the manual</a>
+        </div>
+        <p class="muted" style="margin-top: 1.4rem; font-size: 0.92rem;">
+          Flanko is free. If it earns a place in your sessions, name your own price
+          to fund the next plugin - and hear about it first.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Stefano Baldan</span>
+      <span>
+        <a href="mailto:singintime@gmail.com">singintime@gmail.com</a> ·
+        <a href="https://github.com/singintime">github.com/singintime</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
